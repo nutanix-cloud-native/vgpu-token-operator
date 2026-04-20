@@ -9,7 +9,7 @@ Kubernetes native way to handle VGPU tokens and license validation.
 
 ## Motivation
 
-NVIDIA vGPUs fetch licenses through JWTs via the gridd service.
+NVIDIA vGPUs fetch licenses through JWTs via the grid service.
 While the [NVIDIA GPU Operator](https://github.com/NVIDIA/gpu-operator/) facilitates licensing for its own driver deployments via mounted ConfigMaps, it doesn't solve the problem for systems with pre-installed vGPU drivers.
 In these environments, there's no inherent mechanism to automatically update expired JWTs, forcing manual intervention on every node. This project addresses this specific gap by offering a Kubernetes-native solution to streamline the token update process for these pre-installed driver setups.
 
@@ -35,7 +35,7 @@ Absolutely Required:
 Things you probably have if you're looking at this project.
 
 1. Valid vgpu token with a corresponding license server
-1. VGPU drivers on host hyper-visor
+1. VGPU drivers on host hypervisor
 1. VM Image with VGPU driver installed
 
 To deploy helm chart to your cluster during development run
