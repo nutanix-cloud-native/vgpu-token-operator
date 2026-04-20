@@ -6,7 +6,7 @@ The NVIDIA vGPU Token Manager is a Kubernetes controller that streamlines the di
 
 ## Motivation
 
-NVIDIA vGPUs fetch licenses using JWTs managed via the host's gridd service. In Kubernetes, manual JWT handling is complex. This initiative proposes a Kubernetes Operator to automate JWT distribution for vGPU nodes. A key function is to also monitor and report vGPU license status using Kubernetes-native mechanisms, simplifying management and providing integrated cluster visibility.
+NVIDIA vGPUs fetch licenses using JWTs managed via the host's grid service. In Kubernetes, manual JWT handling is complex. This initiative proposes a Kubernetes Operator to automate JWT distribution for vGPU nodes. A key function is to also monitor and report vGPU license status using Kubernetes-native mechanisms, simplifying management and providing integrated cluster visibility.
 
 ## Sequence Diagram
 
