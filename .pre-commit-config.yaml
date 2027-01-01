@@ -1,6 +1,12 @@
 # Copyright 2025 Nutanix. All rights reserved.
 # SPDX-License-Identifier: Apache-2.0
 
+# Pin Node for language: node hooks (markdownlint). Unpinned "latest" currently
+# resolves to a Node 27 alpha and crashes nodeenv with:
+# ValueError: invalid literal for int() with base 10: '0-alpha'
+default_language_version:
+  node: 26.15.1
+
 repos:
 - repo: local
   hooks:
